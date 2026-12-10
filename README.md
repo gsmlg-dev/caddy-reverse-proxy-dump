@@ -1,3 +1,20 @@
+# Moved to caddy-plugins
+
+Development has moved to **[gsmlg-dev/caddy-plugins](https://github.com/gsmlg-dev/caddy-plugins)**.
+
+- New location: [proxydump](https://github.com/gsmlg-dev/caddy-plugins/tree/main/proxydump).
+- New Go package: `github.com/gsmlg-dev/caddy-plugins/proxydump`.
+- Build instructions and maintained documentation: [plugin README](https://github.com/gsmlg-dev/caddy-plugins/blob/main/proxydump/README.md).
+- The Caddy module ID and existing configuration names are preserved; update Go imports and xcaddy paths when switching.
+
+The new monorepo is currently **private** and requires access. This repository's
+existing source, tags and history remain available as historical references.
+Please use the new repository for further development.
+
+---
+
+## Historical README
+
 # caddy-reverse-proxy-dump
 
 Caddy plugin that captures full HTTP request/response data (headers + bodies) for traffic passing through a reverse proxy. Output is JSONL to file or stdout. Intended for debugging and traffic inspection — **not for production use**.
